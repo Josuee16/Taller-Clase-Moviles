@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:letterSpacing="0.05"
+        android:text="ANDROID APP"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Fila de 3 iconos circulares -->
+
+    <!-- Icono 1 → HOME2 -->
+    <Button
+        android:id="@+id/btnHome2"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="40dp"
+        android:contentDescription="Home 2"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:padding="30dp"
+        android:textSize="16sp"
+        app:cornerRadius="40dp"
+        app:icon="@android:drawable/btn_star_big_on"
+        app:iconPadding="0dp"
+        app:layout_constraintEnd_toStartOf="@+id/btnEjercicio4"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitulo"
+        app:strokeColor="?attr/colorPrimary"
+        app:strokeWidth="2dp" />
+
+    <TextView
+        android:id="@+id/tvHome2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Home 2"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/btnHome2"
+        app:layout_constraintStart_toStartOf="@+id/btnHome2"
+        app:layout_constraintTop_toBottomOf="@+id/btnHome2" />
+
+    <!-- Icono 2 → ejercicio4 -->
+    <Button
+        android:id="@+id/btnEjercicio4"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="Ejercicio 4"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:padding="30dp"
+        android:textSize="16sp"
+        app:cornerRadius="40dp"
+        app:icon="@android:drawable/ic_btn_speak_now"
+        app:layout_constraintEnd_toStartOf="@+id/btnEjercicio5"
+        app:layout_constraintStart_toEndOf="@+id/btnHome2"
+        app:layout_constraintTop_toTopOf="@+id/btnHome2"
+        app:strokeColor="?attr/colorPrimary"
+        app:strokeWidth="2dp" />
+
+    <TextView
+        android:id="@+id/tvEjercicio4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Ícono "
+        android:textColor="?attr/colorPrimary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/btnEjercicio4"
+        app:layout_constraintStart_toStartOf="@+id/btnEjercicio4"
+        app:layout_constraintTop_toBottomOf="@+id/btnEjercicio4" />
+
+    <!-- Icono 3 → ejercicio5 -->
+    <Button
+        android:id="@+id/btnEjercicio5"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="32dp"
+        android:contentDescription="Ejercicio 5"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:padding="30dp"
+        android:textSize="16sp"
+        app:cornerRadius="40dp"
+        app:icon="@android:drawable/ic_menu_view"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btnEjercicio4"
+        app:layout_constraintTop_toTopOf="@+id/btnHome2"
+        app:strokeColor="?attr/colorPrimary"
+        app:strokeWidth="2dp" />
+
+    <TextView
+        android:id="@+id/tvEjercicio5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Calculadora básica"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/btnEjercicio5"
+        app:layout_constraintStart_toStartOf="@+id/btnEjercicio5"
+        app:layout_constraintTop_toBottomOf="@+id/btnEjercicio5" />
+
+    <!-- Botón 1 → ejercicio1 (Tarjeta de Perfil) -->
+    <Button
+        android:id="@+id/btnPerfil"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="32dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:text="Tarjeta de Perfil"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        app:cornerRadius="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvHome2"
+        app:strokeColor="?attr/colorPrimary"
+        app:strokeWidth="2dp" />
+
+    <!-- Botón 2 → ejercicio2 -->
+    <Button
+        android:id="@+id/btnEjercicio2"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="16dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:text="Tarjeta de noticia"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        app:cornerRadius="4dp"
+        app:layout_constraintEnd_toEndOf="@+id/btnPerfil"
+        app:layout_constraintStart_toStartOf="@+id/btnPerfil"
+        app:layout_constraintTop_toBottomOf="@+id/btnPerfil"
+        app:strokeColor="?attr/colorPrimary"
+        app:strokeWidth="2dp" />
+
+    <!-- Botón 3 → ejercicio3 -->
+    <Button
+        android:id="@+id/btnEjercicio3"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="16dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:text="Pantalla de login"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        app:cornerRadius="4dp"
+        app:layout_constraintEnd_toEndOf="@+id/btnPerfil"
+        app:layout_constraintStart_toStartOf="@+id/btnPerfil"
+        app:layout_constraintTop_toBottomOf="@+id/btnEjercicio2"
+        app:strokeColor="?attr/colorPrimary"
+        app:strokeWidth="2dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
